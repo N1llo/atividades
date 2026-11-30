@@ -1,3 +1,3 @@
 # Atividades
 
-ATIVIDADES feitas com o objetivo de estudo de diferentes linguagens
+Atividades feitas com o objetivo do estudo de diferentes linguagens
